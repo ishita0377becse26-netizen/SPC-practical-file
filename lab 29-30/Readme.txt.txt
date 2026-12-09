@@ -1,0 +1,5 @@
+Aim: Write the following programs using switch case statement:
+(i)To check that an input alphabet is vowel or consonant
+(ii)To check whether a number is positive, negative or zero  
+Concept Used: 
+switch-case with character and integer cases

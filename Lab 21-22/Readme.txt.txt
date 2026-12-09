@@ -1,0 +1,3 @@
+Aim: Create a program using while loop to print the sum of first n natural numbers.
+Concept Used: 
+while loop, counter and accumulator.
